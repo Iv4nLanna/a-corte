@@ -68,6 +68,7 @@ export function PiecePanel({ piece, game, canCourt, canBribe, onCourt, onBribe }
         {piece.color === 'white' ? 'Corte Marfim' : 'Corte Ônix'}
       </span>
       <h3>{piece.title}</h3>
+      <span className="panel-ornament" />
       <p className="kind">
         {KIND_LABEL[piece.kind]} em {sqName(piece.square)}
       </p>
