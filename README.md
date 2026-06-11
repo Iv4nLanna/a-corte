@@ -57,6 +57,13 @@ de nomes e traços na criação da partida (reproduzível pela seed).
   `applyAction` + `cloneState`).
 - `src/render/` — PixiJS (WebGL): auras, partículas, névoa, velas, parallax.
 - `src/ui/` — React: painel da peça, feed da crônica, ações de corte.
-- `src/audio/` — trilha procedural via WebAudio (sem assets): drone, camada de
-  tensão que cresce com a inquietação da corte, pulso de guerra na iminência de
-  traição.
+- `src/audio/` — trilha procedural via WebAudio: drone, camada de tensão que
+  cresce com a inquietação da corte, pulso de guerra na iminência de traição.
+
+## Créditos
+
+- Peças: conjunto **fantasy** de [Maurizio Monge](https://github.com/maurimo/chess-art)
+  (licença MIT), nos renders distribuídos pelo [lichess](https://github.com/lichess-org/lila).
+- Tipografia: [Cinzel, Cinzel Decorative e Cormorant Garamond](https://fonts.google.com)
+  (SIL Open Font License).
+- Mármore, pergaminho, moldura e partículas: gerados proceduralmente em código.
